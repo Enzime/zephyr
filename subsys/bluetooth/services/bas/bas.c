@@ -69,7 +69,7 @@ static const struct bt_gatt_cpf level_cpf = {
 	.exponent = 0x0,
 	.unit = 0x27AD,        /* Percentage */
 	.name_space = 0x01,    /* Bluetooth SIG */
-	.description = 0x0106, /* "main" */
+	.description = 0x010D, /* "left" */
 };
 
 BT_GATT_SERVICE_DEFINE(
@@ -78,6 +78,7 @@ BT_GATT_SERVICE_DEFINE(
 			       BT_GATT_PERM_READ, read_blvl, NULL, NULL),
 	BT_GATT_CCC(blvl_ccc_cfg_changed, BT_GATT_PERM_READ | BT_GATT_PERM_WRITE),
 	BT_GATT_CPF(&level_cpf),
+	BT_GATT_CUD("Left", BT_GATT_PERM_READ),
 #if defined(CONFIG_BT_BAS_BLS)
 	BT_GATT_CHARACTERISTIC(BT_UUID_BAS_BATTERY_LEVEL_STATUS,
 			       BT_GATT_CHRC_READ | BT_GATT_CHRC_NOTIFY | BT_GATT_CHRC_INDICATE,

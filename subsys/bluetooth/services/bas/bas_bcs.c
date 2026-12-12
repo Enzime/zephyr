@@ -11,7 +11,7 @@
 #include <zephyr/logging/log.h>
 LOG_MODULE_DECLARE(bas, CONFIG_BT_BAS_LOG_LEVEL);
 
-#define BATTERY_CRITICAL_STATUS_CHAR_IDX 9
+#define BATTERY_CRITICAL_STATUS_CHAR_IDX 10
 
 static uint8_t battery_critical_status;
 

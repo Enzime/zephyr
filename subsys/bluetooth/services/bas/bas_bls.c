@@ -15,7 +15,7 @@ LOG_MODULE_DECLARE(bas, CONFIG_BT_BAS_LOG_LEVEL);
 /* The battery level status of a battery. */
 static struct bt_bas_bls bls;
 
-#define BT_BAS_IDX_BATT_LVL_STATUS_CHAR_VAL 6
+#define BT_BAS_IDX_BATT_LVL_STATUS_CHAR_VAL 7
 
 /* Notify/Indicate all connections */
 static struct bt_gatt_indicate_params ind_params;
